@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Vector database
+db/
+
+# Python cache
+__pycache__/
+
+# Editor settings
+.vscode/
